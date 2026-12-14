@@ -1,0 +1,13 @@
+method,split,accuracy_pct,rounds,uplink_tb,downlink_tb,client_memory_gb
+FedAvg,homogeneous,75.2,120,25.9,25.9,1.08
+FedAvg,dir_0.5,70.1,120,25.9,25.9,1.08
+FedAvg,dir_0.1,44.7,120,25.9,25.9,1.08
+FedProx,homogeneous,74.8,120,25.9,25.9,1.08
+FedProx,dir_0.5,70.2,120,25.9,25.9,1.08
+FedProx,dir_0.1,46.1,120,25.9,25.9,1.08
+PPBC,homogeneous,84.1,96,25.9,103.7,2.16
+PPBC,dir_0.5,82.9,96,25.9,103.7,2.16
+PPBC,dir_0.1,60.8,96,25.9,103.7,2.16
+PPBC+,homogeneous,78.9,106,25.8,57.2,2.16
+PPBC+,dir_0.5,82.6,106,25.8,57.2,2.16
+PPBC+,dir_0.1,54.8,106,25.8,57.2,2.16

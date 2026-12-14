@@ -1,0 +1,16 @@
+Source: Food-101, FasterViT, 200 clients; 12 reported method/split endpoints.
+Partitions: homogeneous, Dirichlet alpha=0.5, Dirichlet alpha=0.1.
+Accuracy resolution: 0.1 percentage points. Nearest-rounding assumption:
+absolute error up to 0.05 points per endpoint, up to 0.10 per difference.
+Run-level variance and confidence intervals: unavailable in source table.
+
+split | FedAvg % | FedProx % | PPBC % | PPBC+ % | best baseline | PPBC gap (pp) | PPBC+ gap (pp)
+homogeneous | 75.2 | 74.8 | 84.1 | 78.9 | FedAvg | 8.9 | 3.7
+dir_0.5 | 70.1 | 70.2 | 82.9 | 82.6 | FedProx | 12.7 | 12.4
+dir_0.1 | 44.7 | 46.1 | 60.8 | 54.8 | FedProx | 14.7 | 8.7
+
+method | rounds (aggregations or epochs) | up TB | down TB | peak GB/client | total TB | down / FedAvg | total / FedAvg | memory / FedAvg
+FedAvg | 120 | 25.9 | 25.9 | 1.08 | 51.8 | 1.00 | 1.00 | 1.00
+FedProx | 120 | 25.9 | 25.9 | 1.08 | 51.8 | 1.00 | 1.00 | 1.00
+PPBC | 96 | 25.9 | 103.7 | 2.16 | 129.6 | 4.00 | 2.50 | 2.00
+PPBC+ | 106 | 25.8 | 57.2 | 2.16 | 83.0 | 2.21 | 1.60 | 2.00

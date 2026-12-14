@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{Equal uplink budget, \textsc{FasterViT} on \textsc{Food101}, $M=200$.}
+\label{tab:budget}
+\centering
+\small
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{l ccc c cc c}
+\toprule
+ & \multicolumn{3}{c}{Acc. (\%), \textbf{distr-}} & & \multicolumn{2}{c}{Volume (TB)} & Mem. \\
+\cmidrule(lr){2-4}\cmidrule(lr){6-7}
+Method & \textbf{1} & \textbf{2} & \textbf{3} & Rounds & Up & Down & (GB) \\
+\midrule
+\texttt{FedAvg} & 75.2 & 70.1 & 44.7 & 120 & 25.9 & 25.9 & 1.08 \\
+\texttt{FedProx} & 74.8 & 70.2 & 46.1 & 120 & 25.9 & 25.9 & 1.08 \\
+\midrule
+\rowcolor{mygreen}
+\texttt{PPBC} & \textbf{84.1} & \textbf{82.9} & \textbf{60.8} & 96 & 25.9 & 103.7 & 2.16 \\
+\rowcolor{mygreen}
+\texttt{PPBC+} & 78.9 & 82.6 & 54.8 & 106 & 25.8 & 57.2 & 2.16 \\
+\bottomrule
+\end{tabular}
+\end{table}

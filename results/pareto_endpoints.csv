@@ -1,0 +1,13 @@
+split,method,accuracy_pct,total_tb,client_memory_gb,nondominated,dominators
+homogeneous,FedAvg,75.2,51.8,1.08,1,
+homogeneous,FedProx,74.8,51.8,1.08,0,FedAvg
+homogeneous,PPBC,84.1,129.6,2.16,1,
+homogeneous,PPBC+,78.9,83.0,2.16,1,
+dir_0.5,FedAvg,70.1,51.8,1.08,0,FedProx
+dir_0.5,FedProx,70.2,51.8,1.08,1,
+dir_0.5,PPBC,82.9,129.6,2.16,1,
+dir_0.5,PPBC+,82.6,83.0,2.16,1,
+dir_0.1,FedAvg,44.7,51.8,1.08,0,FedProx
+dir_0.1,FedProx,46.1,51.8,1.08,1,
+dir_0.1,PPBC,60.8,129.6,2.16,1,
+dir_0.1,PPBC+,54.8,83.0,2.16,1,
