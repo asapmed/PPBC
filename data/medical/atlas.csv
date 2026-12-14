@@ -1,0 +1,3 @@
+method,threshold_dice_approx,rounds_to_threshold_approx,exchanges_per_round
+FedAvg,0.71,34,10
+PPBC,0.71,17,16

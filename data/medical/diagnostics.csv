@@ -1,0 +1,9 @@
+experiment,measurement,step,unit,value
+T1_joint_centralized,tc,79,epoch,0.359
+T1_joint_centralized,wt,79,epoch,0.534
+T1_joint_centralized,et,79,epoch,0.247
+T1_tc_fedavg,peak_tc,171,round,0.115
+threshold_rescore,original_approx,5,epoch,0.01
+threshold_rescore,threshold_0.5,5,epoch,0.25
+threshold_rescore,original_approx,79,epoch,0.01
+threshold_rescore,threshold_0.5,79,epoch,0.88

@@ -1,0 +1,60 @@
+ATLAS: exchanges to Dice ~0.71
+method|exchanges|saved_percent
+FedAvg|340|0.0
+PPBC|272|20.0
+BraTS: captured points, epochs for centralized and rounds for FedAvg
+epoch|tc|wt|et|reported_mean
+1|0.036|0.241|0.108|0.128
+5|0.060|0.399|0.387|0.282
+9|0.298|0.767|0.584|0.550
+13|0.531|0.865|0.690|0.695
+17|0.516|0.728|0.665|0.636
+21|0.637|0.905|0.739|0.760
+25|0.689|0.885|0.737|0.771
+29|0.741|0.902|0.786|0.810
+35|0.696|0.911|0.790|0.799
+41|0.778|0.915|0.803|0.832
+47|0.785|0.913|0.809|0.836
+53|0.816|0.914|0.838|0.856
+59|0.824|0.907|0.844|0.858
+65|0.814|0.918|0.837|0.856
+71|0.826|0.918|0.834|0.859
+75|0.825|0.918|0.835|0.859
+79|0.825|0.918|0.835|0.859
+round|reported_mean
+0|0.075
+13|0.121
+30|0.127
+42|0.225
+60|0.330
+72|0.350
+81|0.390
+90|0.409
+97|0.447
+99|0.439
+193|0.780
+197|0.781
+199|0.751
+BraTS: T1 and checkpoint diagnostics (distinct protocols)
+experiment|measurement|step|unit|value
+T1_joint_centralized|tc|79|epoch|0.359
+T1_joint_centralized|wt|79|epoch|0.534
+T1_joint_centralized|et|79|epoch|0.247
+T1_tc_fedavg|peak_tc|171|round|0.115
+threshold_rescore|original_approx|5|epoch|0.01
+threshold_rescore|threshold_0.5|5|epoch|0.25
+threshold_rescore|original_approx|79|epoch|0.01
+threshold_rescore|threshold_0.5|79|epoch|0.88
+BraTS: selected-client weights in the three excluded runs
+theta|iter_k|n_clients|selected_weight_in_run|expected_weight|excess_factor
+0.2|2|10|1|0.1|10
+0.5|2|10|1|0.1|10
+0.2|4|10|1|0.1|10
+Two servers: mean of four validation Dice scores at round 150
+scheme|brats_alpha|atlas_alpha|stem_init|mean_dice
+merge|1|0.5|pretrained|0.56425
+merge|5|1|pretrained|0.58350
+merge|5|0.5|reinitialized|0.56175
+swap|1|0.5|pretrained|0.62450
+swap|5|1|pretrained|0.60150
+swap|5|0.5|reinitialized|0.59650

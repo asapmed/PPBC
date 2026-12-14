@@ -1,0 +1,7 @@
+scheme,brats_alpha,atlas_alpha,stem_init,brats_on_brats,atlas_on_atlas,brats_on_atlas,atlas_on_brats
+swap,5,0.5,reinitialized,0.861,0.492,0.523,0.510
+swap,1,0.5,pretrained,0.898,0.515,0.539,0.546
+swap,5,1,pretrained,0.876,0.458,0.494,0.578
+merge,5,0.5,reinitialized,0.818,0.496,0.453,0.480
+merge,1,0.5,pretrained,0.867,0.504,0.440,0.446
+merge,5,1,pretrained,0.837,0.523,0.532,0.442

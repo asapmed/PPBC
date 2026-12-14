@@ -1,0 +1,4 @@
+theta,iter_k,n_clients,selected_weight_in_run
+0.2,2,10,1
+0.5,2,10,1
+0.2,4,10,1
