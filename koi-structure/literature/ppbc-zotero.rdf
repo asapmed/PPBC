@@ -1,0 +1,105 @@
+<?xml version="1.0"?><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:z="http://www.zotero.org/namespaces/export#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bib="http://purl.org/net/biblio#" xmlns:foaf="http://xmlns.com/foaf/0.1/">
+<z:Collection rdf:about="#collection"><dc:title>PPBC ResearcherOS</dc:title>
+<dcterms:hasPart rdf:resource="#mcmahan2017communication"/>
+<dcterms:hasPart rdf:resource="#li2020federated"/>
+<dcterms:hasPart rdf:resource="#cho2022towards"/>
+<dcterms:hasPart rdf:resource="#karimireddy2020scaffold"/>
+<dcterms:hasPart rdf:resource="#bossard14food-101"/>
+<dcterms:hasPart rdf:resource="#bylinkin2025robust"/>
+</z:Collection>
+<rdf:Description rdf:about="#mcmahan2017communication">
+<z:itemType>conferencePaper</z:itemType>
+<dc:title>Communication-Efficient Learning of Deep Networks from Decentralized Data</dc:title>
+<dc:date>2017</dc:date>
+<dc:description>Citation Key: mcmahan2017communication</dc:description>
+<dc:identifier><dcterms:URI><rdf:value>https://proceedings.mlr.press/v54/mcmahan17a.html</rdf:value></dcterms:URI></dc:identifier>
+<bib:authors><rdf:Seq>
+<rdf:li><foaf:Person><foaf:surname>McMahan</foaf:surname><foaf:givenName>Brendan</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Moore</foaf:surname><foaf:givenName>Eider</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Ramage</foaf:surname><foaf:givenName>Daniel</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Hampson</foaf:surname><foaf:givenName>Seth</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Agüera y Arcas</foaf:surname><foaf:givenName>Blaise</foaf:givenName></foaf:Person></rdf:li>
+</rdf:Seq></bib:authors>
+<z:proceedingsTitle>Proceedings of AISTATS</z:proceedingsTitle>
+<bib:pages>1273-1282</bib:pages>
+</rdf:Description>
+<rdf:Description rdf:about="#li2020federated">
+<z:itemType>conferencePaper</z:itemType>
+<dc:title>Federated optimization in heterogeneous networks</dc:title>
+<dc:date>2020</dc:date>
+<dc:description>Citation Key: li2020federated</dc:description>
+<dc:identifier><dcterms:URI><rdf:value>https://proceedings.mlsys.org/paper_files/paper/2020/hash/1f5fe83998a09396ebe6477d9475ba0c-Abstract.html</rdf:value></dcterms:URI></dc:identifier>
+<bib:authors><rdf:Seq>
+<rdf:li><foaf:Person><foaf:surname>Li</foaf:surname><foaf:givenName>Tian</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Sahu</foaf:surname><foaf:givenName>Anit Kumar</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Zaheer</foaf:surname><foaf:givenName>Manzil</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Sanjabi</foaf:surname><foaf:givenName>Maziar</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Talwalkar</foaf:surname><foaf:givenName>Ameet</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Smith</foaf:surname><foaf:givenName>Virginia</foaf:givenName></foaf:Person></rdf:li>
+</rdf:Seq></bib:authors>
+<z:proceedingsTitle>Proceedings of machine learning and systems</z:proceedingsTitle>
+<bib:pages>429-450</bib:pages>
+</rdf:Description>
+<rdf:Description rdf:about="#cho2022towards">
+<z:itemType>conferencePaper</z:itemType>
+<dc:title>Towards understanding biased client selection in federated learning</dc:title>
+<dc:date>2022</dc:date>
+<dc:description>Citation Key: cho2022towards</dc:description>
+<dc:identifier><dcterms:URI><rdf:value>https://proceedings.mlr.press/v151/jee-cho22a.html</rdf:value></dcterms:URI></dc:identifier>
+<bib:authors><rdf:Seq>
+<rdf:li><foaf:Person><foaf:surname>Cho</foaf:surname><foaf:givenName>Yae Jee</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Wang</foaf:surname><foaf:givenName>Jianyu</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Joshi</foaf:surname><foaf:givenName>Gauri</foaf:givenName></foaf:Person></rdf:li>
+</rdf:Seq></bib:authors>
+<z:proceedingsTitle>Proceedings of AISTATS</z:proceedingsTitle>
+<bib:pages>10351-10375</bib:pages>
+</rdf:Description>
+<rdf:Description rdf:about="#karimireddy2020scaffold">
+<z:itemType>conferencePaper</z:itemType>
+<dc:title>SCAFFOLD: Stochastic controlled averaging for federated learning</dc:title>
+<dc:date>2020</dc:date>
+<dc:description>Citation Key: karimireddy2020scaffold</dc:description>
+<dc:identifier><dcterms:URI><rdf:value>https://proceedings.mlr.press/v119/karimireddy20a.html</rdf:value></dcterms:URI></dc:identifier>
+<bib:authors><rdf:Seq>
+<rdf:li><foaf:Person><foaf:surname>Karimireddy</foaf:surname><foaf:givenName>Sai Praneeth</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Kale</foaf:surname><foaf:givenName>Satyen</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Mohri</foaf:surname><foaf:givenName>Mehryar</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Reddi</foaf:surname><foaf:givenName>Sashank</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Stich</foaf:surname><foaf:givenName>Sebastian</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Suresh</foaf:surname><foaf:givenName>Ananda Theertha</foaf:givenName></foaf:Person></rdf:li>
+</rdf:Seq></bib:authors>
+<z:proceedingsTitle>Proceedings of ICML</z:proceedingsTitle>
+<bib:pages>5132-5143</bib:pages>
+</rdf:Description>
+<rdf:Description rdf:about="#bossard14food-101">
+<z:itemType>conferencePaper</z:itemType>
+<dc:title>Food-101 – mining discriminative components with random forests</dc:title>
+<dc:date>2014</dc:date>
+<dc:description>Citation Key: bossard14food-101</dc:description>
+<dc:identifier><dcterms:URI><rdf:value>https://doi.org/10.1007/978-3-319-10599-4_29</rdf:value></dcterms:URI></dc:identifier>
+<bib:authors><rdf:Seq>
+<rdf:li><foaf:Person><foaf:surname>Bossard</foaf:surname><foaf:givenName>Lukas</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Guillaumin</foaf:surname><foaf:givenName>Matthieu</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Van Gool</foaf:surname><foaf:givenName>Luc</foaf:givenName></foaf:Person></rdf:li>
+</rdf:Seq></bib:authors>
+<z:proceedingsTitle>Computer vision – ECCV 2014</z:proceedingsTitle>
+<bib:pages>446-461</bib:pages>
+</rdf:Description>
+<rdf:Description rdf:about="#bylinkin2025robust">
+<z:itemType>manuscript</z:itemType>
+<dc:title>A robust training method for federated learning with partial participation</dc:title>
+<dc:date>2025</dc:date>
+<dc:description>Citation Key: bylinkin2025robust</dc:description>
+<dc:identifier><dcterms:URI><rdf:value>https://openreview.net/forum?id=QP0mGwfv0G</rdf:value></dcterms:URI></dc:identifier>
+<bib:authors><rdf:Seq>
+<rdf:li><foaf:Person><foaf:surname>Bylinkin</foaf:surname><foaf:givenName>Dmitry</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Medyakov</foaf:surname><foaf:givenName>Daniil</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Aletov</foaf:surname><foaf:givenName>Vladimir</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Bashirov</foaf:surname><foaf:givenName>Nail</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Diskin</foaf:surname><foaf:givenName>Michael</foaf:givenName></foaf:Person></rdf:li>
+<rdf:li><foaf:Person><foaf:surname>Beznosikov</foaf:surname><foaf:givenName>Aleksandr</foaf:givenName></foaf:Person></rdf:li>
+</rdf:Seq></bib:authors>
+<z:proceedingsTitle></z:proceedingsTitle>
+<bib:pages></bib:pages>
+</rdf:Description>
+</rdf:RDF>

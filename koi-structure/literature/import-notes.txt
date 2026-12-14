@@ -1,0 +1,7 @@
+Коллекция PPBC ResearcherOS, 14-12-2026
+
+Для переноса в другую библиотеку Zotero импортируйте ppbc-zotero.rdf командой File → Import → A file. В RDF записаны шесть публикаций и коллекция, которая их объединяет. Импорт выполняется один раз. Повторный импорт в ту же библиотеку может создать дубликаты. Файл references.json содержит те же библиографические записи в формате CSL JSON.
+
+В проверенном локальном запуске POST /connector/import прочитал RDF. Затем POST /connector/updateSession с идентификатором этой сессии и выбранной коллекцией поместил все шесть записей в PPBC ResearcherOS. GET http://localhost:23119/api/users/0/collections/HUU5CNUL/items вернул шесть записей. При переносе Zotero присвоит новые ключи. Для поиска ключа коллекции используйте GET /api/users/0/collections.
+
+Для подготовки данных ResearcherOS записи из GET обработаны функцией koi.literature.zotero._item_to_paper. Результат сохранен в zotero-import.json. Поле arxiv_url в формате ResearcherOS содержит URL первоисточника независимо от сайта. Из этого списка получен selection.json функцией koi.literature.selection._papers_from_data. Файл соответствует формату literature/selection.json в проекте ResearcherOS. Операции выполнены через локальный API Zotero. Проверка доступа к облачной учетной записи не входила в этот маршрут.

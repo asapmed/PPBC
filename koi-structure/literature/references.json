@@ -1,0 +1,229 @@
+[
+  {
+    "author": [
+      {
+        "family": "McMahan",
+        "given": "Brendan"
+      },
+      {
+        "family": "Moore",
+        "given": "Eider"
+      },
+      {
+        "family": "Ramage",
+        "given": "Daniel"
+      },
+      {
+        "family": "Hampson",
+        "given": "Seth"
+      },
+      {
+        "family": "Agüera y Arcas",
+        "given": "Blaise"
+      }
+    ],
+    "container-title": "Proceedings of AISTATS",
+    "id": "mcmahan2017communication",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "page": "1273-1282",
+    "publisher": "PMLR",
+    "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+    "type": "paper-conference",
+    "volume": "54",
+    "URL": "https://proceedings.mlr.press/v54/mcmahan17a.html"
+  },
+  {
+    "author": [
+      {
+        "family": "Li",
+        "given": "Tian"
+      },
+      {
+        "family": "Sahu",
+        "given": "Anit Kumar"
+      },
+      {
+        "family": "Zaheer",
+        "given": "Manzil"
+      },
+      {
+        "family": "Sanjabi",
+        "given": "Maziar"
+      },
+      {
+        "family": "Talwalkar",
+        "given": "Ameet"
+      },
+      {
+        "family": "Smith",
+        "given": "Virginia"
+      }
+    ],
+    "container-title": "Proceedings of machine learning and systems",
+    "id": "li2020federated",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "page": "429-450",
+    "title": "Federated optimization in heterogeneous networks",
+    "type": "paper-conference",
+    "volume": "2",
+    "URL": "https://proceedings.mlsys.org/paper_files/paper/2020/hash/1f5fe83998a09396ebe6477d9475ba0c-Abstract.html"
+  },
+  {
+    "author": [
+      {
+        "family": "Cho",
+        "given": "Yae Jee"
+      },
+      {
+        "family": "Wang",
+        "given": "Jianyu"
+      },
+      {
+        "family": "Joshi",
+        "given": "Gauri"
+      }
+    ],
+    "container-title": "Proceedings of AISTATS",
+    "id": "cho2022towards",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "page": "10351-10375",
+    "publisher": "PMLR",
+    "title": "Towards understanding biased client selection in federated learning",
+    "type": "paper-conference",
+    "volume": "151",
+    "URL": "https://proceedings.mlr.press/v151/jee-cho22a.html"
+  },
+  {
+    "author": [
+      {
+        "family": "Karimireddy",
+        "given": "Sai Praneeth"
+      },
+      {
+        "family": "Kale",
+        "given": "Satyen"
+      },
+      {
+        "family": "Mohri",
+        "given": "Mehryar"
+      },
+      {
+        "family": "Reddi",
+        "given": "Sashank"
+      },
+      {
+        "family": "Stich",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Suresh",
+        "given": "Ananda Theertha"
+      }
+    ],
+    "container-title": "Proceedings of ICML",
+    "id": "karimireddy2020scaffold",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "page": "5132-5143",
+    "publisher": "PMLR",
+    "title": "SCAFFOLD: Stochastic controlled averaging for federated learning",
+    "title-short": "SCAFFOLD",
+    "type": "paper-conference",
+    "volume": "119",
+    "URL": "https://proceedings.mlr.press/v119/karimireddy20a.html"
+  },
+  {
+    "DOI": "10.1007/978-3-319-10599-4_29",
+    "author": [
+      {
+        "family": "Bossard",
+        "given": "Lukas"
+      },
+      {
+        "family": "Guillaumin",
+        "given": "Matthieu"
+      },
+      {
+        "family": "Van Gool",
+        "given": "Luc"
+      }
+    ],
+    "container-title": "Computer vision – ECCV 2014",
+    "id": "bossard14food-101",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "page": "446-461",
+    "publisher": "Springer International Publishing",
+    "title": "Food-101 – mining discriminative components with random forests",
+    "type": "paper-conference",
+    "URL": "https://doi.org/10.1007/978-3-319-10599-4_29"
+  },
+  {
+    "URL": "https://openreview.net/forum?id=QP0mGwfv0G",
+    "author": [
+      {
+        "family": "Bylinkin",
+        "given": "Dmitry"
+      },
+      {
+        "family": "Medyakov",
+        "given": "Daniil"
+      },
+      {
+        "family": "Aletov",
+        "given": "Vladimir"
+      },
+      {
+        "family": "Bashirov",
+        "given": "Nail"
+      },
+      {
+        "family": "Diskin",
+        "given": "Michael"
+      },
+      {
+        "family": "Beznosikov",
+        "given": "Aleksandr"
+      }
+    ],
+    "id": "bylinkin2025robust",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "publisher": "Manuscript submitted to NeurIPS 2025",
+    "title": "A robust training method for federated learning with partial participation",
+    "type": ""
+  }
+]

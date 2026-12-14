@@ -1,0 +1,40 @@
+{
+  "papers": [
+    {
+      "url": "https://proceedings.mlsys.org/paper_files/paper/2020/hash/1f5fe83998a09396ebe6477d9475ba0c-Abstract.html",
+      "title": "Federated optimization in heterogeneous networks",
+      "authors": "Tian Li, Anit Kumar Sahu, Manzil Zaheer, Maziar Sanjabi, Ameet Talwalkar, Virginia Smith",
+      "year": "2020"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v151/jee-cho22a.html",
+      "title": "Towards understanding biased client selection in federated learning",
+      "authors": "Yae Jee Cho, Jianyu Wang, Gauri Joshi",
+      "year": "2022"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v119/karimireddy20a.html",
+      "title": "SCAFFOLD: Stochastic controlled averaging for federated learning",
+      "authors": "Sai Praneeth Karimireddy, Satyen Kale, Mehryar Mohri, Sashank Reddi, Sebastian Stich, Ananda Theertha Suresh",
+      "year": "2020"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-319-10599-4_29",
+      "title": "Food-101 – mining discriminative components with random forests",
+      "authors": "Lukas Bossard, Matthieu Guillaumin, Luc Van Gool",
+      "year": "2014"
+    },
+    {
+      "url": "https://openreview.net/forum?id=QP0mGwfv0G",
+      "title": "A robust training method for federated learning with partial participation",
+      "authors": "Dmitry Bylinkin, Daniil Medyakov, Vladimir Aletov, Nail Bashirov, Michael Diskin, Aleksandr Beznosikov",
+      "year": "2025"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v54/mcmahan17a.html",
+      "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+      "authors": "Brendan McMahan, Eider Moore, Daniel Ramage, Seth Hampson, Blaise Agüera y Arcas",
+      "year": "2017"
+    }
+  ]
+}

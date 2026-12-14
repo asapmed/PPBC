@@ -1,0 +1,66 @@
+{
+  "collection": "PPBC ResearcherOS",
+  "collection_key": "HUU5CNUL",
+  "papers": [
+    {
+      "title": "Federated optimization in heterogeneous networks",
+      "arxiv_url": "https://proceedings.mlsys.org/paper_files/paper/2020/hash/1f5fe83998a09396ebe6477d9475ba0c-Abstract.html",
+      "authors": "Tian Li, Anit Kumar Sahu, Manzil Zaheer, Maziar Sanjabi, Ameet Talwalkar, Virginia Smith",
+      "year": 2020,
+      "abstract": "",
+      "abstract_preview": "",
+      "source": "zotero",
+      "zotero_key": "RLL3MUED"
+    },
+    {
+      "title": "Towards understanding biased client selection in federated learning",
+      "arxiv_url": "https://proceedings.mlr.press/v151/jee-cho22a.html",
+      "authors": "Yae Jee Cho, Jianyu Wang, Gauri Joshi",
+      "year": 2022,
+      "abstract": "",
+      "abstract_preview": "",
+      "source": "zotero",
+      "zotero_key": "VAPIJTKA"
+    },
+    {
+      "title": "SCAFFOLD: Stochastic controlled averaging for federated learning",
+      "arxiv_url": "https://proceedings.mlr.press/v119/karimireddy20a.html",
+      "authors": "Sai Praneeth Karimireddy, Satyen Kale, Mehryar Mohri, Sashank Reddi, Sebastian Stich, Ananda Theertha Suresh",
+      "year": 2020,
+      "abstract": "",
+      "abstract_preview": "",
+      "source": "zotero",
+      "zotero_key": "2KQRM6TG"
+    },
+    {
+      "title": "Food-101 – mining discriminative components with random forests",
+      "arxiv_url": "https://doi.org/10.1007/978-3-319-10599-4_29",
+      "authors": "Lukas Bossard, Matthieu Guillaumin, Luc Van Gool",
+      "year": 2014,
+      "abstract": "",
+      "abstract_preview": "",
+      "source": "zotero",
+      "zotero_key": "QI9R28ED"
+    },
+    {
+      "title": "A robust training method for federated learning with partial participation",
+      "arxiv_url": "https://openreview.net/forum?id=QP0mGwfv0G",
+      "authors": "Dmitry Bylinkin, Daniil Medyakov, Vladimir Aletov, Nail Bashirov, Michael Diskin, Aleksandr Beznosikov",
+      "year": 2025,
+      "abstract": "",
+      "abstract_preview": "",
+      "source": "zotero",
+      "zotero_key": "TDYCT56M"
+    },
+    {
+      "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+      "arxiv_url": "https://proceedings.mlr.press/v54/mcmahan17a.html",
+      "authors": "Brendan McMahan, Eider Moore, Daniel Ramage, Seth Hampson, Blaise Agüera y Arcas",
+      "year": 2017,
+      "abstract": "",
+      "abstract_preview": "",
+      "source": "zotero",
+      "zotero_key": "BS7PI23V"
+    }
+  ]
+}
